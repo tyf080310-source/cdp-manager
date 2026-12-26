@@ -1,0 +1,7 @@
+/work/
+/dist/
+/install-result.json
+/offline-result.json
+/test-result.json
+/*.zip
+__pycache__/
